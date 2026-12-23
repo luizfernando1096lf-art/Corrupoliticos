@@ -1,5 +1,5 @@
 # Dependências de desenvolvimento (testes e empacotamento)
 -r requirements.txt
-pytest>=8,<10
+pytest>=9.2.0,<10
 pyinstaller>=6.11,<8
 pillow>=10,<13
