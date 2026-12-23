@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+*.egg-info/
+.eggs/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+
+# Configuração local (pode conter senha do MySQL e chaves de API)
+.env
+.env.*
+!.env.example
+config.env
+
+# MySQL portátil do projeto (servidor + dados, ~1 GB)
+.localdb/
+
+# Empacotamento
+build/
+dist/
+*.spec
+*.manifest
+
+# Logs e cache locais
+*.log
+logs/
+
+# Exportações e rascunhos locais na raiz (dados de uso pessoal)
+/despesas_*.xlsx
+/dossie_*.pdf
+/relatorio_*.csv
+/auditoria_*.xlsx
+/devolucao*.txt
+
+# Capturas temporárias de QA (as telas oficiais ficam em docs/ui_*.png)
+docs/crop_*.png
+docs/test_*.png
+docs/font_*.png
+
+# Ferramentas / IDE
+.idea/
+.vscode/
+*.sublime-*
+*.swp
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini

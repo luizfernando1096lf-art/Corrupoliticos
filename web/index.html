@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrupoliticos — API e Web</title>
+<style>
+  :root {
+    --bg:#0B0F14; --card:#141B25; --border:#212C3A; --text:#E8EEF5;
+    --muted:#8FA0B5; --accent:#00C48C; --red:#FF6B6B; --amber:#F5B546;
+    --blue:#4C8DFF;
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:"Segoe UI", system-ui, sans-serif; background:var(--bg); color:var(--text); }
+  header { display:flex; align-items:center; gap:16px; padding:14px 24px; background:var(--card); border-bottom:1px solid var(--border); flex-wrap:wrap; }
+  header h1 { margin:0; font-size:18px; }
+  .muted { color:var(--muted); }
+  .small { font-size:12px; }
+  nav { display:flex; gap:8px; padding:10px 24px; background:var(--card); border-bottom:1px solid var(--border); flex-wrap:wrap; }
+  nav button { background:transparent; border:1px solid var(--border); color:var(--text); padding:6px 14px; border-radius:6px; cursor:pointer; }
+  nav button.active { background:var(--accent); color:#0B0F14; border-color:var(--accent); font-weight:700; }
+  main { padding:20px 24px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:16px; margin-bottom:16px; }
+  .card h3 { margin:0 0 12px; font-size:15px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin-bottom:16px; }
+  .stat { background:#101720; border:1px solid var(--border); border-radius:8px; padding:12px; }
+  .stat .v { font-size:20px; font-weight:800; }
+  .stat .l { color:var(--muted); font-size:11px; text-transform:uppercase; letter-spacing:.5px; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th, td { padding:8px 10px; border-bottom:1px solid var(--border); text-align:left; vertical-align:top; }
+  th { color:var(--muted); font-size:11px; text-transform:uppercase; }
+  .badge { display:inline-block; padding:2px 8px; border-radius:10px; font-size:11px; font-weight:700; }
+  .alta { background:#FF6B6B22; color:#FF6B6B; }
+  .media { background:#F5B54622; color:#F5B546; }
+  .baixa { background:#4C8DFF22; color:#4C8DFF; }
+  .row { cursor:pointer; }
+  .row:hover { background:#1a2432; }
+  input, select { background:#0F1620; border:1px solid var(--border); color:var(--text); padding:6px 10px; border-radius:6px; }
+  .btn { background:var(--accent); color:#0B0F14; border:none; padding:6px 12px; border-radius:6px; cursor:pointer; font-weight:700; }
+  .btn.ghost { background:transparent; color:var(--text); border:1px solid var(--border); font-weight:400; }
+  .filters { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px; align-items:center; }
+  .hidden { display:none; }
+  .detail { background:#101720; border:1px solid var(--border); border-radius:8px; padding:14px; margin-top:12px; font-size:13px; line-height:1.6; }
+  .detail pre { white-space:pre-wrap; margin:8px 0 0; font-size:12px; color:var(--muted); }
+  .notice { border-left:3px solid var(--amber); background:#F5B54611; padding:10px 14px; border-radius:0 8px 8px 0; font-size:12px; color:#E8D5A8; margin-bottom:16px; }
+  .pager { display:flex; gap:8px; align-items:center; margin-top:10px; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Corrupoliticos</h1>
+  <span class="muted small">API e interface web para jornalistas e pesquisadores</span>
+  <div style="margin-left:auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+    <label class="muted small" for="apikey">Chave da API</label>
+    <input id="apikey" placeholder="opcional" style="width:170px;" autocomplete="off">
+    <button class="btn ghost" onclick="salvarChave()">Salvar</button>
+    <button class="btn" onclick="refreshAll()">Atualizar</button>
+  </div>
+</header>
+<nav>
+  <button class="active" data-tab="dashboard" onclick="showTab('dashboard')">Visão geral</button>
+  <button data-tab="parlamentares" onclick="showTab('parlamentares')">Parlamentares</button>
+  <button data-tab="fornecedores" onclick="showTab('fornecedores')">Fornecedores</button>
+  <button data-tab="auditoria" onclick="showTab('auditoria')">Auditoria</button>
+  <button data-tab="precos" onclick="showTab('precos')">Preços públicos</button>
+  <button data-tab="alertas" onclick="showTab('alertas')">Alertas</button>
+  <button data-tab="conferencias" onclick="showTab('conferencias')">Conferências</button>
+  <button class="btn ghost" onclick="window.open('/api/docs','_blank')">Documentação da API</button>
+</nav>
+<main>
+  <div class="notice">
+    Indícios apontam padrões que merecem conferência documental. Não são prova de crime,
+    ilegalidade ou má-fé. Totais usam o valor restituído; face e glosa ficam visíveis quando informadas.
+  </div>
+
+  <section id="tab-dashboard">
+    <div class="grid" id="stats"></div>
+    <div class="card"><h3>Maiores gastos restituídos</h3><div id="top-parl"></div></div>
+    <div class="card"><h3>Indícios por severidade</h3><div id="top-sev"></div></div>
+  </section>
+
+  <section id="tab-parlamentares" class="hidden">
+    <div class="filters">
+      <input id="p-q" placeholder="Nome" onkeydown="if(event.key==='Enter')loadParlamentares()">
+      <input id="p-uf" placeholder="UF" style="width:70px;" onkeydown="if(event.key==='Enter')loadParlamentares()">
+      <input id="p-partido" placeholder="Partido" style="width:110px;" onkeydown="if(event.key==='Enter')loadParlamentares()">
+      <input id="p-ano" placeholder="Ano" style="width:80px;" onkeydown="if(event.key==='Enter')loadParlamentares()">
+      <select id="p-ord">
+        <option value="total_desc">Maior gasto</option>
+        <option value="notas_desc">Mais notas</option>
+        <option value="nome_asc">Nome</option>
+        <option value="total_asc">Menor gasto</option>
+      </select>
+      <button class="btn" onclick="loadParlamentares()">Buscar</button>
+    </div>
+    <div id="parl-status" class="muted small" style="margin-bottom:8px;"></div>
+    <div id="parl-table"></div>
+    <div class="detail hidden" id="parl-detail"></div>
+  </section>
+
+  <section id="tab-fornecedores" class="hidden">
+    <div class="filters">
+      <input id="f-cnpj" placeholder="CNPJ (opcional)" onkeydown="if(event.key==='Enter')loadFornecedores()">
+      <input id="f-ano" placeholder="Ano" style="width:80px;" onkeydown="if(event.key==='Enter')loadFornecedores()">
+      <input id="f-min" placeholder="Valor mínimo" style="width:130px;" onkeydown="if(event.key==='Enter')loadFornecedores()">
+      <button class="btn" onclick="loadFornecedores()">Buscar</button>
+    </div>
+    <div id="forn-status" class="muted small" style="margin-bottom:8px;"></div>
+    <div id="forn-table"></div>
+    <div class="detail hidden" id="forn-detail"></div>
+  </section>
+
+  <section id="tab-auditoria" class="hidden">
+    <div class="filters">
+      <input id="a-ano" placeholder="Ano" style="width:80px;">
+      <select id="a-sev">
+        <option value="">Todas as severidades</option>
+        <option value="alta">Alta</option>
+        <option value="media">Média</option>
+        <option value="baixa">Baixa</option>
+      </select>
+      <input id="a-regra" placeholder="Regra (ex.: sobrepreco)" style="width:200px;">
+      <input id="a-uf" placeholder="UF" style="width:70px;">
+      <input id="a-forn" placeholder="Fornecedor" style="width:160px;">
+      <button class="btn" onclick="loadAuditoria()">Analisar</button>
+      <button class="btn ghost" onclick="baixarAuditoria()">Baixar JSON</button>
+    </div>
+    <div id="audit-stats"></div>
+    <div id="audit-status" class="muted small" style="margin-bottom:8px;"></div>
+    <div id="audit-table"></div>
+  </section>
+
+  <section id="tab-precos" class="hidden">
+    <div class="notice">
+      Medianas de preços praticados em compras públicas do Compras.gov.br. As notas da
+      CEAP/CEAPS não informam quantidade nem código de catálogo: a quantidade implícita é
+      apenas uma ordem de grandeza. Referência acima da mediana não prova sobrepreço.
+    </div>
+    <div class="filters">
+      <button class="btn" onclick="loadPrecos()">Atualizar</button>
+      <span class="muted small">Amostra mínima para uso no indício: <span id="precos-min">—</span>.</span>
+    </div>
+    <div id="precos-status" class="muted small" style="margin-bottom:8px;"></div>
+    <div id="precos-table"></div>
+    <div class="card" style="margin-top:16px;">
+      <h3>Sem referência externa confiável</h3>
+      <div id="precos-sem" class="muted small">Carregando…</div>
+    </div>
+  </section>
+
+  <section id="tab-alertas" class="hidden">
+    <div class="filters">
+      <select id="al-filtro">
+        <option value="">Todos</option>
+        <option value="1">Somente não lidos</option>
+      </select>
+      <button class="btn" onclick="loadAlertas()">Atualizar</button>
+    </div>
+    <div id="alertas-table"></div>
+  </section>
+
+  <section id="tab-conferencias" class="hidden">
+    <div class="filters">
+      <select id="c-status">
+        <option value="">Todos os status</option>
+        <option value="em_analise">Em análise</option>
+        <option value="confirmado">Confirmado</option>
+        <option value="descartado">Descartado</option>
+      </select>
+      <button class="btn" onclick="loadConferencias()">Atualizar</button>
+    </div>
+    <div id="conf-table"></div>
+  </section>
+</main>
+<script>
+function chave(){ return document.getElementById('apikey').value.trim(); }
+function salvarChave(){
+  const valor = chave();
+  if(valor) localStorage.setItem('corrupoliticos_key', valor);
+  else localStorage.removeItem('corrupoliticos_key');
+  document.getElementById('apikey').placeholder = valor ? 'chave salva' : 'opcional';
+  refreshAll();
+}
+(function iniciarChave(){
+  const daUrl = new URLSearchParams(location.search).get('key') || '';
+  const salva = localStorage.getItem('corrupoliticos_key') || '';
+  document.getElementById('apikey').value = daUrl || salva;
+})();
+
+function url(path, params){
+  const u = new URL(path, location.origin);
+  if(chave()) u.searchParams.set('key', chave());
+  Object.entries(params || {}).forEach(([a,b]) => {
+    if(b !== null && b !== undefined && b !== '') u.searchParams.set(a,b);
+  });
+  return u.toString();
+}
+async function get(path, params){
+  const r = await fetch(url(path, params));
+  const texto = await r.text();
+  let dados;
+  try { dados = JSON.parse(texto); } catch(_) { dados = {erro:texto}; }
+  if(!r.ok) throw new Error(dados.erro || ('HTTP ' + r.status));
+  return dados;
+}
+function money(v){
+  return Number(v || 0).toLocaleString('pt-BR', {style:'currency', currency:'BRL'});
+}
+function esc(s){
+  return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+function fmtData(v){
+  if(!v) return '—';
+  const s = String(v);
+  // Datas puras (AAAA-MM-DD) não têm fuso: new Date() as leria como UTC e
+  // recuaria um dia no horário de Brasília.
+  const pura = s.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if(pura) return pura[3] + '/' + pura[2] + '/' + pura[1];
+  const d = new Date(s);
+  if(isNaN(d.getTime())) return esc(s);
+  return d.toLocaleDateString('pt-BR');
+}
+function mostrarErro(id, e){ document.getElementById(id).innerHTML = '<p class="muted">' + esc(e.message) + '</p>'; }
+function badge(sev){ return '<span class="badge ' + esc(sev || 'baixa') + '">' + esc(sev || '—') + '</span>'; }
+
+function showTab(name){
+  document.querySelectorAll('main section').forEach(s => s.classList.add('hidden'));
+  document.getElementById('tab-' + name).classList.remove('hidden');
+  document.querySelectorAll('nav button[data-tab]').forEach(b => b.classList.toggle('active', b.dataset.tab === name));
+  if(name === 'dashboard') loadDashboard();
+  if(name === 'parlamentares') loadParlamentares();
+  if(name === 'fornecedores') loadFornecedores();
+  if(name === 'auditoria') loadAuditoria();
+  if(name === 'precos') loadPrecos();
+  if(name === 'alertas') loadAlertas();
+  if(name === 'conferencias') loadConferencias();
+}
+function refreshAll(){
+  const ativo = document.querySelector('nav button.active');
+  showTab(ativo ? ativo.dataset.tab : 'dashboard');
+}
+
+async function loadDashboard(){
+  let anos = [];
+  try {
+    const dados = await get('/api/estatisticas');
+    const r = dados.resumo || {};
+    anos = dados.anos_disponiveis || [];
+    document.getElementById('stats').innerHTML = `
+      <div class="stat"><div class="l">Parlamentares</div><div class="v">${esc(r.parlamentares || 0)}</div></div>
+      <div class="stat"><div class="l">Notas</div><div class="v">${Number(r.notas || 0).toLocaleString('pt-BR')}</div></div>
+      <div class="stat"><div class="l">Total restituído</div><div class="v">${money(r.total)}</div></div>
+      <div class="stat"><div class="l">Alertas não lidos</div><div class="v">${esc(dados.alertas_nao_lidos || 0)}</div></div>
+      <div class="stat"><div class="l">Anos disponíveis</div><div class="v small">${anos.length ? anos.join(' · ') : '—'}</div></div>
+    `;
+    const ranking = await get('/api/parlamentares', {limite:10, ordenacao:'total_desc'});
+    const linhas = (ranking.itens || []).map(p => `
+      <tr class="row" onclick="showParlDetail(${Number(p.id)})">
+        <td>${esc(p.nome)}</td><td>${esc(p.partido)}</td><td>${esc(p.uf)}</td>
+        <td>${money(p.total)}</td><td>${Number(p.notas || 0).toLocaleString('pt-BR')}</td>
+      </tr>`).join('');
+    document.getElementById('top-parl').innerHTML = `<table><thead><tr><th>Nome</th><th>Partido</th><th>UF</th><th>Restituído</th><th>Notas</th></tr></thead><tbody>${linhas || '<tr><td colspan="5" class="muted">Sem dados.</td></tr>'}</tbody></table>`;
+  } catch(e) {
+    mostrarErro('stats', e);
+    mostrarErro('top-parl', e);
+  }
+  try {
+    const anoAudit = anos[0] || '';
+    document.getElementById('top-sev').innerHTML = '<p class="muted">Analisando indícios…</p>';
+    const audit = await get('/api/auditoria', {ano: anoAudit, limite: 2000});
+    const porSev = {};
+    (audit.indicios || []).forEach(i => { porSev[i.severidade || 'baixa'] = (porSev[i.severidade || 'baixa'] || 0) + 1; });
+    const sevHtml = Object.entries(porSev).map(([s,n]) => `<tr><td>${badge(s)}</td><td>${Number(n).toLocaleString('pt-BR')}</td></tr>`).join('');
+    document.getElementById('top-sev').innerHTML = `<p class="muted small">Ano ${anoAudit || 'todos'} · ${Number((audit.resumo || {}).total_indicios || 0).toLocaleString('pt-BR')} indício(s)</p><table><thead><tr><th>Severidade</th><th>Indícios</th></tr></thead><tbody>${sevHtml || '<tr><td colspan="2" class="muted">Nenhum indício no recorte.</td></tr>'}</tbody></table>`;
+  } catch(e) {
+    mostrarErro('top-sev', e);
+  }
+}
+
+async function loadParlamentares(){
+  const params = {
+    q: document.getElementById('p-q').value,
+    uf: document.getElementById('p-uf').value,
+    partido: document.getElementById('p-partido').value,
+    ano: document.getElementById('p-ano').value,
+    ordenacao: document.getElementById('p-ord').value,
+    limite: 100,
+  };
+  document.getElementById('parl-status').textContent = 'Carregando…';
+  try {
+    const dados = await get('/api/parlamentares', params);
+    const linhas = (dados.itens || []).map(p => `
+      <tr class="row" onclick="showParlDetail(${Number(p.id)})">
+        <td>${esc(p.nome)}</td><td>${esc(p.partido)}</td><td>${esc(p.uf)}</td>
+        <td>${esc(p.cargo)}</td><td>${money(p.total)}</td><td>${Number(p.notas || 0).toLocaleString('pt-BR')}</td>
+        <td>${fmtData(p.ultima_despesa)}</td>
+      </tr>`).join('');
+    document.getElementById('parl-table').innerHTML = `<table><thead><tr><th>Nome</th><th>Partido</th><th>UF</th><th>Cargo</th><th>Restituído</th><th>Notas</th><th>Última nota</th></tr></thead><tbody>${linhas || '<tr><td colspan="7" class="muted">Nenhum resultado.</td></tr>'}</tbody></table>`;
+    document.getElementById('parl-status').textContent = `${Number(dados.total || 0).toLocaleString('pt-BR')} parlamentar(es) no recorte · exibindo ${dados.itens.length}.`;
+  } catch(e) {
+    document.getElementById('parl-status').textContent = '';
+    mostrarErro('parl-table', e);
+  }
+}
+
+async function showParlDetail(id){
+  showTab('parlamentares');
+  const detalhe = document.getElementById('parl-detail');
+  detalhe.classList.remove('hidden');
+  detalhe.innerHTML = '<span class="muted">Carregando ficha, notas e indícios…</span>';
+  try {
+    const p = await get('/api/parlamentares/' + id);
+    const d = await get('/api/parlamentares/' + id + '/despesas', {limite:20});
+    const ind = await get('/api/parlamentares/' + id + '/indicios', {ano: document.getElementById('p-ano').value});
+    let html = `<b>${esc(p.nome)}</b> — ${esc(p.partido)}/${esc(p.uf)} · ${esc(p.cargo)}<br>
+      <span class="muted">Total restituído: ${money(p.total || 0)} · Notas: ${Number(d.total || 0).toLocaleString('pt-BR')}</span>`;
+    if(d.itens && d.itens.length){
+      html += '<br><br><b>Últimas notas</b><br>' + d.itens.map(n => `
+        <div style="border-top:1px solid var(--border);padding:6px 0;">
+          ${fmtData(n.data_documento)} · ${esc(n.categoria)} · ${esc(n.fornecedor)} · ${money(n.valor_liquido)}
+          <span class="muted">(face ${money(n.valor_documento)}, glosa ${n.valor_glosa == null ? '—' : money(n.valor_glosa)})</span>
+        </div>`).join('');
+    }
+    const indicios = ind.indicios || [];
+    if(indicios.length){
+      html += '<br><b>Indícios</b><br>' + indicios.map(i => `
+        <div style="border-top:1px solid var(--border);padding:6px 0;">
+          ${badge(i.severidade)} <b>${esc(i.regra_titulo || i.regra)}</b> · ${money(i.valor)}<br>
+          <span class="muted">${esc(i.evidencia || '')}</span>
+        </div>`).join('');
+    } else {
+      html += '<br><span class="muted">Nenhum indício automático no recorte.</span>';
+    }
+    detalhe.innerHTML = html;
+  } catch(e) {
+    detalhe.innerHTML = '<p class="muted">' + esc(e.message) + '</p>';
+  }
+}
+
+async function loadFornecedores(){
+  const cnpj = document.getElementById('f-cnpj').value;
+  const params = {
+    cnpj: cnpj,
+    ano: document.getElementById('f-ano').value,
+    valor_min: document.getElementById('f-min').value,
+    limite: 100,
+  };
+  document.getElementById('forn-status').textContent = 'Carregando…';
+  try {
+    const dados = await get('/api/fornecedores', params);
+    if(cnpj){
+      document.getElementById('forn-table').innerHTML = '<p class="muted">Consulte os detalhes abaixo.</p>';
+      document.getElementById('forn-status').textContent = '';
+      await showFornDetail(cnpj);
+      return;
+    }
+    const linhas = (dados.itens || []).map(f => `
+      <tr class="row" onclick="showFornDetail('${esc(f.cnpj)}')">
+        <td>${esc(f.fornecedor)}</td><td>${esc(f.cnpj)}</td>
+        <td>${money(f.total)}</td><td>${Number(f.notas || 0).toLocaleString('pt-BR')}</td>
+        <td>${esc(f.parlamentares)}</td>
+      </tr>`).join('');
+    document.getElementById('forn-table').innerHTML = `<table><thead><tr><th>Fornecedor</th><th>CNPJ</th><th>Restituído</th><th>Notas</th><th>Parlamentares</th></tr></thead><tbody>${linhas || '<tr><td colspan="5" class="muted">Nenhum resultado.</td></tr>'}</tbody></table>`;
+    document.getElementById('forn-status').textContent = `${Number(dados.total || 0).toLocaleString('pt-BR')} fornecedor(es) no recorte · exibindo ${dados.itens.length}.`;
+  } catch(e) {
+    document.getElementById('forn-status').textContent = '';
+    mostrarErro('forn-table', e);
+  }
+}
+
+async function showFornDetail(cnpj){
+  const detalhe = document.getElementById('forn-detail');
+  detalhe.classList.remove('hidden');
+  detalhe.innerHTML = '<span class="muted">Carregando cadastro…</span>';
+  try {
+    const f = await get('/api/fornecedores/' + encodeURIComponent(cnpj));
+    let html = `<b>${esc(f.razao_social || f.nome_fantasia || f.cnpj)}</b> — ${esc(f.cnpj)}<br>
+      <span class="muted">UF: ${esc(f.uf || '—')} · Município: ${esc(f.municipio || '—')} · Situação: ${esc(f.situacao || '—')} · Abertura: ${fmtData(f.data_abertura)}</span><br>
+      <span class="muted">CNAE: ${esc(f.cnae || '—')} ${esc(f.cnae_descricao || '')} · Capital social: ${f.capital_social == null ? '—' : money(f.capital_social)}</span>`;
+    if(f.erro) html += `<br><span class="muted">Cadastro: ${esc(f.erro)}</span>`;
+    if(f.resumo){
+      html += `<br><br><b>No recorte sincronizado</b> · Restituído: ${money(f.resumo.total)} · Notas: ${Number(f.resumo.notas || 0).toLocaleString('pt-BR')} · Parlamentares: ${esc(f.resumo.parlamentares || 0)}<br>
+        <span class="muted">Primeira nota: ${fmtData(f.resumo.primeira)} · Última: ${fmtData(f.resumo.ultima)}</span>`;
+    }
+    detalhe.innerHTML = html;
+  } catch(e) {
+    detalhe.innerHTML = '<p class="muted">' + esc(e.message) + '</p>';
+  }
+}
+
+async function loadAuditoria(){
+  const params = {
+    ano: document.getElementById('a-ano').value,
+    severidade: document.getElementById('a-sev').value,
+    regra: document.getElementById('a-regra').value,
+    uf: document.getElementById('a-uf').value,
+    fornecedor: document.getElementById('a-forn').value,
+    limite: 300,
+  };
+  document.getElementById('audit-status').textContent = 'Analisando… isso pode levar alguns segundos.';
+  try {
+    const dados = await get('/api/auditoria', params);
+    const r = dados.resumo || {};
+    document.getElementById('audit-stats').innerHTML = `
+      <div class="stat"><div class="l">Indícios</div><div class="v">${Number(r.total_indicios || 0).toLocaleString('pt-BR')}</div></div>
+      <div class="stat"><div class="l">Notas analisadas</div><div class="v">${Number(r.despesas_analisadas || 0).toLocaleString('pt-BR')}</div></div>
+      <div class="stat"><div class="l">Valor citado</div><div class="v">${money(r.valor_envolvido)}</div></div>
+      <div class="stat"><div class="l">Cruzamentos</div><div class="v">${Number(r.cruzamentos || 0).toLocaleString('pt-BR')}</div></div>
+      <div class="stat"><div class="l">Glosa informada</div><div class="v small">${r.notas_glosa_informada == null ? '—' : Number(r.notas_glosa_informada).toLocaleString('pt-BR') + ' nota(s)'}</div></div>
+    `;
+    const linhas = (dados.indicios || []).map(i => `
+      <tr>
+        <td>${badge(i.severidade)}</td>
+        <td>${esc(i.regra_titulo || i.regra)}</td>
+        <td>${esc(i.parlamentar)}</td>
+        <td>${esc(i.fornecedor || '—')}</td>
+        <td>${money(i.valor)}</td>
+        <td>${esc(i.evidencia || '')}</td>
+      </tr>`).join('');
+    document.getElementById('audit-table').innerHTML = `<table><thead><tr><th>Sev.</th><th>Regra</th><th>Parlamentar</th><th>Fornecedor</th><th>Valor</th><th>Evidência</th></tr></thead><tbody>${linhas || '<tr><td colspan="6" class="muted">Nenhum indício no recorte.</td></tr>'}</tbody></table>`;
+    document.getElementById('audit-status').textContent = `${(dados.indicios || []).length} indício(s) exibido(s) de ${Number(r.total_indicios || 0).toLocaleString('pt-BR')}.`;
+  } catch(e) {
+    document.getElementById('audit-status').textContent = '';
+    mostrarErro('audit-table', e);
+  }
+}
+
+function baixarAuditoria(){
+  const params = new URLSearchParams({
+    ano: document.getElementById('a-ano').value,
+    severidade: document.getElementById('a-sev').value,
+    regra: document.getElementById('a-regra').value,
+    uf: document.getElementById('a-uf').value,
+    fornecedor: document.getElementById('a-forn').value,
+    limite: '5000',
+  });
+  if(chave()) params.set('key', chave());
+  window.open('/api/auditoria?' + params.toString(), '_blank');
+}
+
+async function loadPrecos(){
+  document.getElementById('precos-status').textContent = 'Carregando referências…';
+  try {
+    const dados = await get('/api/precos');
+    document.getElementById('precos-min').textContent = dados.amostra_minima || '—';
+    const cache = {};
+    (dados.itens || []).forEach(i => { cache[i.categoria] = i; });
+    const linhas = (dados.catalogo || []).map(meta => {
+      const c = cache[meta.categoria] || {};
+      const mediana = Number(c.mediana || 0);
+      const amostra = Number(c.amostra || 0);
+      const confiavel = mediana > 0 && amostra >= Number(dados.amostra_minima || 8);
+      const situacao = confiavel ? 'Confiável' : (c.categoria ? 'Amostra insuficiente' : 'Sem cache local');
+      const cor = confiavel ? 'var(--accent)' : (c.categoria ? 'var(--amber)' : 'var(--muted)');
+      const periodo = c.periodo_inicio && c.periodo_fim
+        ? fmtData(c.periodo_inicio) + ' a ' + fmtData(c.periodo_fim)
+        : '—';
+      const fonte = c.url || meta.url;
+      return `<tr>
+        <td>${esc(meta.categoria)}</td>
+        <td>${esc(c.nome || meta.nome)}<br><span class="muted small">${esc(meta.rotulo_tipo)} ${esc(meta.codigo)}</span></td>
+        <td>${esc(c.unidade || '—')}</td>
+        <td>${mediana > 0 ? money(mediana) : '—'}</td>
+        <td>${amostra ? Number(amostra).toLocaleString('pt-BR') : '—'}</td>
+        <td>${periodo}</td>
+        <td style="color:${cor};font-weight:700;">${situacao}</td>
+        <td><a href="${esc(fonte)}" target="_blank" rel="noopener">Abrir fonte</a></td>
+      </tr>`;
+    }).join('');
+    document.getElementById('precos-table').innerHTML = `<table><thead><tr><th>Categoria</th><th>Item de referência</th><th>Unidade</th><th>Mediana</th><th>Amostra</th><th>Período</th><th>Situação</th><th>Fonte</th></tr></thead><tbody>${linhas || '<tr><td colspan="8" class="muted">Nenhuma referência cadastrada.</td></tr>'}</tbody></table>`;
+    const sem = (dados.sem_referencia || []).map(s => `<div style="border-top:1px solid var(--border);padding:6px 0;"><b>${esc(s.categoria)}</b>: ${esc(s.motivo)}</div>`).join('');
+    document.getElementById('precos-sem').innerHTML = sem || '<span class="muted">Nenhuma categoria pendente.</span>';
+    const r = dados.resumo || {};
+    document.getElementById('precos-status').textContent = `${Number(r.total || 0).toLocaleString('pt-BR')} referência(s) em cache · ${Number(r.confiaveis || 0).toLocaleString('pt-BR')} com amostra suficiente · fonte: ${dados.fonte || 'Compras.gov.br'}.`;
+  } catch(e) {
+    document.getElementById('precos-status').textContent = '';
+    mostrarErro('precos-table', e);
+  }
+}
+
+async function loadAlertas(){
+  try {
+    const dados = await get('/api/alertas', {
+      nao_lidos: document.getElementById('al-filtro').value,
+      limite: 500,
+    });
+    const linhas = (dados.itens || []).map(a => `
+      <tr>
+        <td>${esc(a.id)}</td><td>${esc(a.tipo)}</td><td>${esc(a.titulo)}</td>
+        <td>${esc(a.descricao || '')}</td><td>${a.lido ? 'Sim' : 'Não'}</td>
+        <td>${fmtData(a.criado_em)}</td>
+      </tr>`).join('');
+    document.getElementById('alertas-table').innerHTML = `<table><thead><tr><th>#</th><th>Tipo</th><th>Título</th><th>Descrição</th><th>Lido</th><th>Criado</th></tr></thead><tbody>${linhas || '<tr><td colspan="6" class="muted">Nenhum alerta.</td></tr>'}</tbody></table>`;
+  } catch(e) {
+    mostrarErro('alertas-table', e);
+  }
+}
+
+async function loadConferencias(){
+  try {
+    const dados = await get('/api/conferencias', {
+      status: document.getElementById('c-status').value,
+      limite: 500,
+    });
+    const linhas = (dados.itens || []).map(c => `
+      <tr>
+        <td>${esc(c.id)}</td><td>${esc(c.regra)}</td>
+        <td>${esc(c.status)}</td><td>${esc(c.responsavel || '—')}</td>
+        <td>${esc(c.justificativa || '')}</td><td>${fmtData(c.atualizado_em || c.criado_em)}</td>
+      </tr>`).join('');
+    document.getElementById('conf-table').innerHTML = `<table><thead><tr><th>#</th><th>Regra</th><th>Status</th><th>Responsável</th><th>Justificativa</th><th>Atualizado</th></tr></thead><tbody>${linhas || '<tr><td colspan="6" class="muted">Nenhuma conferência registrada.</td></tr>'}</tbody></table>`;
+  } catch(e) {
+    mostrarErro('conf-table', e);
+  }
+}
+
+showTab('dashboard');
+</script>
+</body>
+</html>

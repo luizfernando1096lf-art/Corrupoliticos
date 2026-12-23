@@ -1,0 +1,3284 @@
+{
+  "ano": 2026,
+  "notas": 170524,
+  "links_unicos": 130432,
+  "documentos_pdf_estimados": 79535,
+  "gb_bruto": 28.477,
+  "gb_bruto_min": 24.721,
+  "gb_bruto_max": 32.656,
+  "gb_texto": 0.636,
+  "gb_embeddings": 5.62,
+  "gb_ocr_temporario": 14.316,
+  "gb_total_recomendado": 41.68,
+  "links_portal_nfe": 49074,
+  "por_grupo": [
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "links": 49074,
+      "amostra": 300,
+      "pdfs": 0,
+      "portais": 300,
+      "vazios": 0,
+      "erros": 0,
+      "media": 0.0,
+      "mediana": 0.0,
+      "p90": 0.0,
+      "desvio": 0.0,
+      "total": 0.0,
+      "total_min": 0.0,
+      "total_max": 0.0,
+      "tamanhos": []
+    },
+    {
+      "fonte": "camara",
+      "grupo": "pdf",
+      "links": 64732,
+      "amostra": 300,
+      "pdfs": 299,
+      "portais": 0,
+      "vazios": 0,
+      "erros": 1,
+      "media": 304559.5317725752,
+      "mediana": 211145,
+      "p90": 714873,
+      "desvio": 246333.49453278384,
+      "total": 19649031785.333332,
+      "total_min": 17907126894.42667,
+      "total_max": 21455238639.986668,
+      "tamanhos": [
+        1019535,
+        201303,
+        357904,
+        280339,
+        1004565,
+        424565,
+        58678,
+        84494,
+        692461,
+        574937,
+        278008,
+        73085,
+        424711,
+        757956,
+        418946,
+        68279,
+        455049,
+        474504,
+        178079,
+        103791,
+        135584,
+        851594,
+        162501,
+        175874,
+        169393,
+        813288,
+        239178,
+        419444,
+        150527,
+        629391,
+        422520,
+        57224,
+        703548,
+        99093,
+        389566,
+        741953,
+        138225,
+        194451,
+        1002714,
+        489071,
+        926526,
+        182963,
+        183047,
+        168061,
+        144906,
+        648984,
+        177265,
+        178188,
+        547790,
+        1020936,
+        148369,
+        861411,
+        92484,
+        631706,
+        234209,
+        1044724,
+        206305,
+        333007,
+        138843,
+        1037742,
+        320622,
+        87435,
+        172339,
+        579683,
+        415778,
+        322928,
+        124209,
+        22703,
+        412167,
+        364099,
+        21970,
+        108980,
+        190922,
+        70896,
+        765944,
+        97136,
+        170897,
+        490145,
+        102423,
+        138135,
+        192429,
+        257159,
+        310154,
+        270750,
+        21454,
+        122624,
+        337307,
+        602211,
+        134935,
+        733631,
+        147319,
+        341514,
+        44126,
+        887356,
+        33150,
+        198928,
+        318674,
+        952578,
+        62812,
+        244823,
+        255674,
+        178063,
+        820761,
+        66771,
+        414938,
+        216626,
+        30635,
+        350569,
+        85213,
+        47111,
+        207246,
+        392861,
+        902415,
+        169175,
+        167967,
+        211406,
+        209527,
+        44751,
+        190834,
+        132703,
+        24893,
+        603293,
+        145446,
+        113714,
+        218574,
+        357333,
+        188956,
+        170099,
+        60199,
+        401515,
+        730844,
+        770503,
+        548701,
+        113826,
+        140413,
+        233010,
+        75885,
+        464079,
+        332074,
+        714873,
+        87344,
+        431570,
+        90939,
+        175948,
+        112987,
+        197822,
+        295949,
+        71584,
+        222614,
+        497158,
+        59479,
+        134085,
+        238020,
+        268772,
+        102122,
+        159394,
+        294690,
+        887051,
+        639337,
+        87617,
+        266694,
+        93113,
+        417630,
+        116246,
+        295464,
+        319949,
+        29451,
+        61531,
+        72578,
+        276283,
+        192101,
+        148155,
+        15143,
+        784132,
+        609371,
+        206440,
+        117101,
+        148017,
+        183612,
+        178326,
+        615666,
+        126455,
+        329061,
+        176168,
+        994766,
+        56955,
+        184092,
+        167762,
+        824023,
+        360689,
+        413176,
+        67445,
+        62057,
+        69621,
+        256744,
+        296606,
+        729384,
+        722246,
+        495598,
+        275565,
+        192045,
+        58289,
+        174631,
+        9849,
+        77825,
+        103322,
+        96618,
+        394836,
+        182068,
+        17781,
+        1043258,
+        779698,
+        457754,
+        288267,
+        383583,
+        302472,
+        119848,
+        7414,
+        229313,
+        158538,
+        198907,
+        86665,
+        173088,
+        94505,
+        815050,
+        198467,
+        495064,
+        152676,
+        581603,
+        118260,
+        394713,
+        505850,
+        238193,
+        211145,
+        252682,
+        116835,
+        62684,
+        190238,
+        575200,
+        614582,
+        272117,
+        223843,
+        254552,
+        143944,
+        129754,
+        109948,
+        81096,
+        304074,
+        93580,
+        368268,
+        175974,
+        83469,
+        268165,
+        386249,
+        351521,
+        65032,
+        499977,
+        39603,
+        484260,
+        219957,
+        141122,
+        77704,
+        191192,
+        788412,
+        463284,
+        145319,
+        317814,
+        180196,
+        160234,
+        124753,
+        155558,
+        215017,
+        465230,
+        181916,
+        210750,
+        644248,
+        496566,
+        77926,
+        269890,
+        273775,
+        123742,
+        110468,
+        421687,
+        539081,
+        332608,
+        450705,
+        454324,
+        209940,
+        225795,
+        106501,
+        437766,
+        145362,
+        451082,
+        257670,
+        191723,
+        243531,
+        149102,
+        213939,
+        377656
+      ]
+    },
+    {
+      "fonte": "senado",
+      "grupo": "outro",
+      "links": 16626,
+      "amostra": 300,
+      "pdfs": 271,
+      "portais": 0,
+      "vazios": 29,
+      "erros": 0,
+      "media": 587819.3394833949,
+      "mediana": 262806,
+      "p90": 1298020,
+      "desvio": 1221326.938682272,
+      "total": 8828352852.220001,
+      "total_min": 6813704063.46,
+      "total_max": 11200717291.0,
+      "tamanhos": [
+        265952,
+        61284,
+        39323,
+        61089,
+        54767,
+        145507,
+        59949,
+        1494570,
+        75344,
+        312703,
+        85118,
+        337367,
+        503834,
+        270735,
+        391864,
+        506858,
+        832385,
+        123900,
+        61315,
+        332233,
+        79295,
+        638367,
+        609490,
+        376577,
+        84659,
+        1096336,
+        93140,
+        393512,
+        211624,
+        377038,
+        746131,
+        241144,
+        70496,
+        84147,
+        350717,
+        310467,
+        395894,
+        106619,
+        299732,
+        1691607,
+        86741,
+        1690290,
+        70311,
+        126472,
+        774840,
+        82532,
+        22966,
+        44989,
+        3777819,
+        193910,
+        356669,
+        85023,
+        154111,
+        169808,
+        251334,
+        333976,
+        61332,
+        464865,
+        475729,
+        85349,
+        600975,
+        273883,
+        534083,
+        65425,
+        220043,
+        129233,
+        61670,
+        851744,
+        483179,
+        92928,
+        169714,
+        2171172,
+        482777,
+        1720111,
+        150970,
+        76061,
+        107798,
+        510653,
+        173591,
+        82584,
+        295946,
+        83877,
+        43302,
+        372116,
+        85482,
+        120185,
+        88807,
+        325749,
+        195404,
+        3430438,
+        872430,
+        75344,
+        105861,
+        388522,
+        509102,
+        286579,
+        177315,
+        307714,
+        119918,
+        43463,
+        180041,
+        96350,
+        1039622,
+        10012849,
+        323776,
+        2985637,
+        87702,
+        80184,
+        95076,
+        392116,
+        107932,
+        244280,
+        2125829,
+        113494,
+        629867,
+        178074,
+        44046,
+        333241,
+        58247,
+        471483,
+        367244,
+        314530,
+        1924653,
+        119999,
+        106235,
+        79343,
+        185137,
+        847629,
+        65902,
+        93258,
+        2511827,
+        580525,
+        85755,
+        301129,
+        88617,
+        216360,
+        633870,
+        1309162,
+        62728,
+        236200,
+        431566,
+        465771,
+        723140,
+        924028,
+        406658,
+        5053381,
+        91351,
+        179099,
+        57498,
+        669523,
+        514369,
+        371961,
+        258003,
+        329449,
+        1340546,
+        7351468,
+        38106,
+        92055,
+        984553,
+        301404,
+        100665,
+        58517,
+        108826,
+        473408,
+        259076,
+        84656,
+        390284,
+        311947,
+        84986,
+        84752,
+        257923,
+        91519,
+        874976,
+        1162403,
+        585729,
+        204375,
+        282751,
+        89899,
+        294857,
+        473179,
+        105977,
+        589979,
+        1459316,
+        2090418,
+        107302,
+        1145695,
+        60655,
+        420160,
+        110407,
+        314459,
+        79860,
+        814033,
+        248544,
+        252203,
+        523409,
+        206152,
+        153523,
+        568115,
+        84885,
+        85509,
+        104820,
+        128404,
+        1264138,
+        819924,
+        976514,
+        1697665,
+        504023,
+        57389,
+        406658,
+        447993,
+        1861397,
+        520685,
+        1008836,
+        254500,
+        549298,
+        65163,
+        412722,
+        1140701,
+        121607,
+        262806,
+        239853,
+        105500,
+        117178,
+        448010,
+        381751,
+        321307,
+        379081,
+        1351402,
+        3311696,
+        169584,
+        256339,
+        771869,
+        94320,
+        255984,
+        301069,
+        219418,
+        511875,
+        477895,
+        255063,
+        1024707,
+        5839075,
+        299387,
+        302382,
+        115541,
+        1822998,
+        232879,
+        68206,
+        84549,
+        527991,
+        1939635,
+        28194,
+        281986,
+        167232,
+        88129,
+        60190,
+        175446,
+        86596,
+        230443,
+        293024,
+        169390,
+        287445,
+        93616,
+        11763255,
+        308122,
+        390800,
+        234956,
+        110820,
+        93299,
+        1728067,
+        100714,
+        1298020
+      ]
+    }
+  ],
+  "falhas": [
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8142317",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8065935",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8102062",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8045251",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8136542",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8073286",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8044937",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8105423",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8085292",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8136126",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8067349",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8090709",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8052682",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8097648",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8175369",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8087477",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8093689",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8082458",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8047726",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8161696",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8142534",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8154668",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8077393",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8134700",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8092606",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8138767",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8123559",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8157995",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8068020",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8154141",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8122971",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8088833",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8066843",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8152141",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8156053",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8095131",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8086896",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8120626",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8082855",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8157460",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8047620",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8171007",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8059696",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8174044",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8066825",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8056743",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8066656",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8135517",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8071324",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8052939",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8076865",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8164283",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8050904",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8109397",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8095671",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8075622",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8152883",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8148668",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8073845",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8147035",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8085581",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8165640",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8152642",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8125543",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8134003",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8100938",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8116831",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8059679",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8105994",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8135941",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8123020",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8065095",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8098141",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8077259",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8041039",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8043467",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8175629",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8176262",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8070261",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8136796",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8078272",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8176464",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8058747",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8090570",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8056369",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8061343",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8063673",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8088786",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8123060",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8160817",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8112094",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8156941",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8119693",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8103567",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8154002",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8077908",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8060252",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8056944",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8113441",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8053432",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8072462",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8084090",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8094952",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8139472",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8091223",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8130926",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8122562",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8096501",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8099200",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8102044",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8144372",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8157654",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8077810",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8141461",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8156755",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8041837",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8083027",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8105241",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8165857",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8086201",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8159635",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8169548",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8104458",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8104571",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8052391",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8122253",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8115063",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8065182",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8129523",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8036277",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8059996",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8162996",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8065101",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8137289",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8113289",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8080028",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8055023",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8111733",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8045192",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8118717",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8111820",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8135444",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8058591",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8147197",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8149629",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8119640",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8103412",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8145340",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8155819",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8167961",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8054061",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8161063",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8168436",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8151865",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8136991",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8089902",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8111002",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8104478",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8117999",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8126940",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8164328",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8151241",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8136850",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8142516",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8057907",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8078011",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8046327",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8170436",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8140215",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8054993",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8039466",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8128991",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8083410",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8141843",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8079918",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8122533",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8162669",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8155427",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8080342",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8060948",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8175883",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8153775",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8154336",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8122098",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8122687",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8137005",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8140240",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8040307",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8065217",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8055363",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8149743",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8158442",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8040320",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8082010",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8042805",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8050378",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8165868",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8052947",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8155767",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8138692",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8162402",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8172827",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8127852",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8060838",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8098105",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8077710",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8117730",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8121594",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8112432",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8079853",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8133438",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8086198",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8165008",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8092821",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8101898",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8088536",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8148403",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8103836",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8103092",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8126965",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8115365",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8045479",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8068503",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8126445",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8050241",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8120814",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8055621",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8038288",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8145291",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8134787",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8096066",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8081190",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8068828",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8100089",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8135273",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8117767",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8150654",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8080730",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8121439",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8054767",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8115452",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8049020",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8151125",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8146625",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8089175",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8060962",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8054009",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8051485",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8068505",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8101580",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8155062",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8066164",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8145426",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8073757",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8092219",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8074434",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8132308",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8152689",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8170433",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8056272",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8151718",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8099858",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8063589",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8082374",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8101796",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8098048",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8044454",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8072864",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8153467",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8162163",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8097115",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8137815",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8163018",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8100479",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8144078",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8161251",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8145735",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8117089",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8110599",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8119877",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8077911",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8127567",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8098605",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8068791",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8119596",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8096482",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8050946",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8125904",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8143552",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8048850",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8099097",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8077278",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8140302",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8062179",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8167268",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8100845",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8080063",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8115328",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8156917",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "nfe",
+      "url": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8163450",
+      "categoria": "portal_nfe",
+      "status": 200,
+      "erro": "pagina de portal NFC-e (nao e o documento)"
+    },
+    {
+      "fonte": "camara",
+      "grupo": "pdf",
+      "url": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3695/2026/8131012.pdf",
+      "categoria": "erro",
+      "status": 404,
+      "erro": "HTTP 404"
+    },
+    {
+      "fonte": "senado",
+      "grupo": "outro",
+      "url": "https://www6g.senado.leg.br/transparencia/sen/download/ceaps/documento/281066",
+      "categoria": "vazio",
+      "status": 204,
+      "erro": "sem documento digitalizado (204)"
+    },
+    {
+      "fonte": "senado",
+      "grupo": "outro",
+      "url": "https://www6g.senado.leg.br/transparencia/sen/download/ceaps/documento/299047",
+      "categoria": "vazio",
+      "status": 204,
+      "erro": "sem documento digitalizado (204)"
+    },
+    {
+      "fonte": "senado",
+      "grupo": "outro",
+      "url": "https://www6g.senado.leg.br/transparencia/sen/download/ceaps/documento/298554",
+      "categoria": "vazio",
+      "status": 204,
+      "erro": "sem documento digitalizado (204)"
+    },
+    {
+      "fonte": "senado",
+      "grupo": "outro",
+      "url": "https://www6g.senado.leg.br/transparencia/sen/download/ceaps/documento/279404",
+      "categoria": "vazio",
+      "status": 204,
+      "erro": "sem documento digitalizado (204)"
+    },
+    {
+      "fonte": "senado",
+      "grupo": "outro",
+      "url": "https://www6g.senado.leg.br/transparencia/sen/download/ceaps/documento/293743",
+      "categoria": "vazio",
+      "status": 204,
+      "erro": "sem documento digitalizado (204)"
+    },
+    {
+      "fonte": "senado",
+      "grupo": "outro",
+      "url": "https://www6g.senado.leg.br/transparencia/sen/download/ceaps/documento/301490",
+      "categoria": "vazio",
+      "status": 204,
+      "erro": "sem documento digitalizado (204)"
+    },
+    {
+      "fonte": "senado",
+      "grupo": "outro",
+      "url": "https://www6g.senado.leg.br/transparencia/sen/download/ceaps/documento/292917",
+      "categoria": "vazio",
+      "status": 204,
+      "erro": "sem documento digitalizado (204)"
+    },
+    {
+      "fonte": "senado",
+      "grupo": "outro",
+      "url": "https://www6g.senado.leg.br/transparencia/sen/download/ceaps/documento/287338",
+      "categoria": "vazio",
+      "status": 204,
+      "erro": "sem documento digitalizado (204)"
+    },
+    {
+      "fonte": "senado",
+      "grupo": "outro",
+      "url": "https://www6g.senado.leg.br/transparencia/sen/download/ceaps/documento/289873",
+      "categoria": "vazio",
+      "status": 204,
+      "erro": "sem documento digitalizado (204)"
+    },
+    {
+      "fonte": "senado",
+      "grupo": "outro",
+      "url": "https://www6g.senado.leg.br/transparencia/sen/download/ceaps/documento/297561",
+      "categoria": "vazio",
+      "status": 204,
+      "erro": "sem documento digitalizado (204)"
+    },
+    {
+      "fonte": "senado",
+      "grupo": "outro",
+      "url": "https://www6g.senado.leg.br/transparencia/sen/download/ceaps/documento/302033",
+      "categoria": "vazio",
+      "status": 204,
+      "erro": "sem documento digitalizado (204)"
+    },
+    {
+      "fonte": "senado",
+      "grupo": "outro",
+      "url": "https://www6g.senado.leg.br/transparencia/sen/download/ceaps/documento/289392",
+      "categoria": "vazio",
+      "status": 204,
+      "erro": "sem documento digitalizado (204)"
+    },
+    {
+      "fonte": "senado",
+      "grupo": "outro",
+      "url": "https://www6g.senado.leg.br/transparencia/sen/download/ceaps/documento/302014",
+      "categoria": "vazio",
+      "status": 204,
+      "erro": "sem documento digitalizado (204)"
+    },
+    {
+      "fonte": "senado",
+      "grupo": "outro",
+      "url": "https://www6g.senado.leg.br/transparencia/sen/download/ceaps/documento/302013",
+      "categoria": "vazio",
+      "status": 204,
+      "erro": "sem documento digitalizado (204)"
+    },
+    {
+      "fonte": "senado",
+      "grupo": "outro",
+      "url": "https://www6g.senado.leg.br/transparencia/sen/download/ceaps/documento/300025",
+      "categoria": "vazio",
+      "status": 204,
+      "erro": "sem documento digitalizado (204)"
+    },
+    {
+      "fonte": "senado",
+      "grupo": "outro",
+      "url": "https://www6g.senado.leg.br/transparencia/sen/download/ceaps/documento/298897",
+      "categoria": "vazio",
+      "status": 204,
+      "erro": "sem documento digitalizado (204)"
+    },
+    {
+      "fonte": "senado",
+      "grupo": "outro",
+      "url": "https://www6g.senado.leg.br/transparencia/sen/download/ceaps/documento/301347",
+      "categoria": "vazio",
+      "status": 204,
+      "erro": "sem documento digitalizado (204)"
+    },
+    {
+      "fonte": "senado",
+      "grupo": "outro",
+      "url": "https://www6g.senado.leg.br/transparencia/sen/download/ceaps/documento/295473",
+      "categoria": "vazio",
+      "status": 204,
+      "erro": "sem documento digitalizado (204)"
+    },
+    {
+      "fonte": "senado",
+      "grupo": "outro",
+      "url": "https://www6g.senado.leg.br/transparencia/sen/download/ceaps/documento/290889",
+      "categoria": "vazio",
+      "status": 204,
+      "erro": "sem documento digitalizado (204)"
+    },
+    {
+      "fonte": "senado",
+      "grupo": "outro",
+      "url": "https://www6g.senado.leg.br/transparencia/sen/download/ceaps/documento/283883",
+      "categoria": "vazio",
+      "status": 204,
+      "erro": "sem documento digitalizado (204)"
+    },
+    {
+      "fonte": "senado",
+      "grupo": "outro",
+      "url": "https://www6g.senado.leg.br/transparencia/sen/download/ceaps/documento/283920",
+      "categoria": "vazio",
+      "status": 204,
+      "erro": "sem documento digitalizado (204)"
+    },
+    {
+      "fonte": "senado",
+      "grupo": "outro",
+      "url": "https://www6g.senado.leg.br/transparencia/sen/download/ceaps/documento/299060",
+      "categoria": "vazio",
+      "status": 204,
+      "erro": "sem documento digitalizado (204)"
+    },
+    {
+      "fonte": "senado",
+      "grupo": "outro",
+      "url": "https://www6g.senado.leg.br/transparencia/sen/download/ceaps/documento/286954",
+      "categoria": "vazio",
+      "status": 204,
+      "erro": "sem documento digitalizado (204)"
+    },
+    {
+      "fonte": "senado",
+      "grupo": "outro",
+      "url": "https://www6g.senado.leg.br/transparencia/sen/download/ceaps/documento/299318",
+      "categoria": "vazio",
+      "status": 204,
+      "erro": "sem documento digitalizado (204)"
+    },
+    {
+      "fonte": "senado",
+      "grupo": "outro",
+      "url": "https://www6g.senado.leg.br/transparencia/sen/download/ceaps/documento/290809",
+      "categoria": "vazio",
+      "status": 204,
+      "erro": "sem documento digitalizado (204)"
+    },
+    {
+      "fonte": "senado",
+      "grupo": "outro",
+      "url": "https://www6g.senado.leg.br/transparencia/sen/download/ceaps/documento/285170",
+      "categoria": "vazio",
+      "status": 204,
+      "erro": "sem documento digitalizado (204)"
+    },
+    {
+      "fonte": "senado",
+      "grupo": "outro",
+      "url": "https://www6g.senado.leg.br/transparencia/sen/download/ceaps/documento/298886",
+      "categoria": "vazio",
+      "status": 204,
+      "erro": "sem documento digitalizado (204)"
+    },
+    {
+      "fonte": "senado",
+      "grupo": "outro",
+      "url": "https://www6g.senado.leg.br/transparencia/sen/download/ceaps/documento/298650",
+      "categoria": "vazio",
+      "status": 204,
+      "erro": "sem documento digitalizado (204)"
+    },
+    {
+      "fonte": "senado",
+      "grupo": "outro",
+      "url": "https://www6g.senado.leg.br/transparencia/sen/download/ceaps/documento/298324",
+      "categoria": "vazio",
+      "status": 204,
+      "erro": "sem documento digitalizado (204)"
+    }
+  ]
+}

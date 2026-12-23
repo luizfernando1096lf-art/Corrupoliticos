@@ -1,0 +1,88 @@
+name: Relatar um bug
+description: Informe um problema reproduzível no aplicativo, na API ou nas regras de auditoria.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por contribuir! Antes de enviar, confira o guia `COMO-USAR.md` na raiz do repositório.
+
+        **Não** inclua chaves de API, senhas, `.env`, dumps do banco ou dados pessoais.
+        Para vulnerabilidades de segurança, use o canal privado descrito em `SECURITY.md` em vez de abrir uma issue pública.
+  - type: textarea
+    id: descricao
+    attributes:
+      label: Descrição do problema
+      description: O que aconteceu e o que você esperava que acontecesse?
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Passos para reproduzir
+      placeholder: |
+        1. Abra...
+        2. Clique em...
+        3. Observe...
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área afetada
+      options:
+        - Interface desktop (PySide6)
+        - Auditoria / regras e indícios
+        - Sincronização / enriquecimento
+        - API HTTP / interface web
+        - Modo demonstração (--demo)
+        - Documentação / scripts
+        - Outra
+    validations:
+      required: true
+  - type: dropdown
+    id: modo
+    attributes:
+      label: Como o aplicativo está rodando?
+      multiple: true
+      options:
+        - Modo padrão com MySQL/MariaDB externo
+        - Modo portátil (--local / MariaDB em .localdb)
+        - Modo demonstração (--demo)
+        - API HTTP (API.bat)
+        - Executável gerado pelo PyInstaller
+    validations:
+      required: true
+  - type: input
+    id: ambiente
+    attributes:
+      label: Ambiente
+      placeholder: Windows 11, Python 3.13, MySQL 8.0
+    validations:
+      required: true
+  - type: input
+    id: versao
+    attributes:
+      label: Versão ou commit
+      description: Informe o commit, a tag ou a data do código usado.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs ou capturas de tela
+      description: Cole apenas o trecho relevante e remova dados sensíveis. Capturas de tela podem ser anexadas.
+      render: text
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Contexto adicional
+      description: Se o bug for em uma regra de auditoria, informe a regra, o ano e, se possível, um exemplo anonimizado.
+  - type: checkboxes
+    id: confirmacoes
+    attributes:
+      label: Confirmações
+      options:
+        - label: Removi chaves de API, senhas e dados pessoais deste relato.
+          required: true
+        - label: Verifiquei que não se trata de uma vulnerabilidade de segurança (nesse caso usarei o canal privado do SECURITY.md).
+          required: true

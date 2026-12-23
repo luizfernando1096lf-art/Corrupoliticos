@@ -1,0 +1,58 @@
+name: Sugerir melhoria
+description: Proponha uma nova regra de auditoria, recurso de interface, fonte de dados ou melhoria de documentação.
+title: "[Melhoria] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado pela sugestão! Para entender o escopo e os princípios do projeto, leia o `CONTRIBUTING.md` na raiz do repositório.
+
+        Lembre-se: indícios gerados pelo aplicativo servem para **priorizar a conferência**, não são prova de irregularidade.
+  - type: textarea
+    id: problema
+    attributes:
+      label: Problema ou motivação
+      description: Qual necessidade ou limitação atual esta proposta busca resolver?
+    validations:
+      required: true
+  - type: textarea
+    id: proposta
+    attributes:
+      label: Proposta
+      description: Descreva o comportamento desejado. Se for uma regra de auditoria, informe fonte oficial, critério e limiar sugerido.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área
+      options:
+        - Auditoria / nova regra ou cruzamento
+        - Interface desktop
+        - Sincronização / enriquecimento / fontes oficiais
+        - API HTTP / interface web
+        - Documentação / acessibilidade / testes
+        - Outra
+    validations:
+      required: true
+  - type: textarea
+    id: alternativas
+    attributes:
+      label: Alternativas consideradas
+      description: Outras abordagens que você pensou e por que não as prefere.
+  - type: textarea
+    id: impactos
+    attributes:
+      label: Impactos e riscos
+      description: Possíveis falsos positivos, mudanças de desempenho, dependências novas ou efeitos na linguagem dos indícios.
+  - type: checkboxes
+    id: confirmacoes
+    attributes:
+      label: Confirmações
+      options:
+        - label: Entendo que indícios são ferramentas de priorização e não prova de irregularidade.
+          required: true
+        - label: A proposta usa fontes oficiais e preserva a linguagem cautelosa do projeto.
+          required: true
+        - label: Posso contribuir com um pull request para implementar esta melhoria.
