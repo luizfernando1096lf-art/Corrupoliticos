@@ -187,12 +187,13 @@ def montar_consultas(
             f"https://portaldatransparencia.gov.br/busca?termo={quote_plus(cnpj)}",
             GRUPO_SANCAO,
         )
+        termo_dou = quote_plus(f'"{cnpj}"')
         adicionar(
             "dou",
             "Diário Oficial da União",
             "Publicações oficiais que citam o CNPJ.",
             "https://www.in.gov.br/consulta/-/buscar/dou?"
-            f"q={quote_plus('\"' + cnpj + '\"')}&s=todos&exactDate=all&sortType=0",
+            f"q={termo_dou}&s=todos&exactDate=all&sortType=0",
             GRUPO_DIARIO,
         )
 
